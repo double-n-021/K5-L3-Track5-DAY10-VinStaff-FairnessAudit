@@ -115,5 +115,5 @@ Mỗi bạn cập nhật mục tương ứng (đổi `Mem A/B/C/D` thành `@ten-
 
 ### @Jay-Gabriel (Mem D)
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Chép DPIA Ngày 6 (`capstone/dpia-nhap.md`) và khôi phục trọn bộ `capstone/van-hanh/charter-v0.md` đủ Ngày 2–9 từ các fork của nhóm rồi hoàn thiện mục Ngày 10 (`Công bằng và minh bạch của mô hình`); soạn `capstone/khung-ai/model-card.md` (mục 1–6, 8–10 với bản tóm tắt lời thường cho ứng viên và khung đối chiếu bảng mục 7); hoàn thiện Mục 0 (Thẻ vai — vai Giám đốc vận hành chọn `PP`) và chủ trì Mục 5 (Fairness Theatre — bắt đúng 6 đoạn lỗi `2, 4, 5, 7, 9, 11` và giữ nguyên 6 đoạn đạt chuẩn) trong `ngay-10/lab-10-phan-b/tra-loi.md`; cập nhật đối chiếu DPIA và model card trên `capstone/checkpoint-2.md`.
+- Điều học được: Báo cáo kiểm định "đẹp" của nhà cung cấp rất dễ mắc bẫy *fairness theatre* (bỏ im lặng nhóm nhỏ, rò rỉ ngưỡng trên tập kiểm định, suy đoán giới tính từ tên, ngụy biện bỏ cột nhạy cảm và chọn chỉ số sau khi nhìn kết quả); đồng thời Model card hiệu quả phải tách biệt thông số kỹ thuật cho Ủy ban với bản tóm tắt bằng lời thường, không số thập phân/thuật ngữ và có kênh khiếu nại rõ ràng cho ứng viên.

@@ -8,10 +8,10 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 | Vai | Thước đo | Lý do |
 |---|---|---|
-| Ứng viên ở tỉnh lân cận | … | … |
-| Trưởng phòng tuyển dụng | … | … |
-| Pháp chế | … | … |
-| Giám đốc vận hành | … | … |
+| Ứng viên ở tỉnh lân cận | EO | Tuyển dụng là can thiệp hỗ trợ (cơ hội việc làm), người chịu thiệt lớn nhất khi mô hình sai là ứng viên đủ năng lực nhưng bị loại oan (FN), nên cần tỷ lệ duyệt đúng (TPR) ngang nhau giữa các nhóm. |
+| Trưởng phòng tuyển dụng | EO | Vì duyệt hồ sơ là can thiệp hỗ trợ cấp việc làm và bộ phận tuyển dụng chịu thiệt khi bỏ sót ứng viên thực sự đủ năng lực (sai âm), cần đảm bảo cơ hội được duyệt ngang nhau (TPR ngang nhau) giữa các nhóm đạt yêu cầu. |
+| Pháp chế | DI | Tuyển dụng chịu điều chỉnh cấm phân biệt đối xử gián tiếp theo Bộ luật Lao động 2019 và quy tắc 4/5, nên tác động bất lợi đo bằng tỷ số tỷ lệ duyệt (không lệ thuộc nhãn cũ) là bằng chứng rủi ro pháp lý trực tiếp nhất. |
+| Giám đốc vận hành | PP | Nếu coi việc duyệt tài xế kém an toàn vào đội xe là sai lầm gây hại vận hành (FP), cần tỷ lệ người thật sự đạt chuẩn trong nhóm được duyệt (PPV) tương đương giữa các nhóm để giữ đồng đều chất lượng và an toàn dịch vụ. |
 
 ## 1 · Giao thoa
 
@@ -41,8 +41,8 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 5 · Fairness theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do ngắn cho từng đoạn: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 2, 4, 5, 7, 9, 11
+- Lý do ngắn cho từng đoạn: [2] Chỉ kiểm một chiều giới tính đã kết luận không có tác động bất lợi và bỏ qua các thuộc tính khác/giao thoa; [4] Lược bỏ im lặng nhóm nhỏ mà không ghi lý do, cỡ mẫu n và tỷ lệ duyệt của ô bị loại (vi phạm quy tắc NYC Local Law 144); [5] Rò rỉ dữ liệu kiểm định (tinh chỉnh ngưỡng 0,47 ngay trên chính 4.200 hồ sơ kiểm định rồi tính lại chỉ số trên cùng tập đó để làm đẹp số); [7] Tự suy đoán giới tính từ tên cho 31% hồ sơ khuyết bằng LLM thay vì báo khoảng cận DI (dữ liệu nhân khẩu học suy đoán bị cấm theo Local Law 144); [9] Ngụy biện bỏ cột nhạy cảm là công bằng (fairness through unawareness), bỏ qua biến đại diện (proxy) vẫn tái tạo thiên lệch; [11] Chọn chỉ số đẹp nhất sau khi đã tính cả 5 thước đo (cherry-picking/metric shopping, vi phạm nguyên tắc chọn thước đo trước khi xem số và dễ che giấu bất công như bài học COMPAS). Các đoạn [1], [3], [6], [8], [10], [12] đúng chuẩn kiểm định nên không đánh lỗi.
 
 ## 6 · Kiểm định LLM
 
