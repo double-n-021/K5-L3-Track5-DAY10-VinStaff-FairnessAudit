@@ -10,10 +10,10 @@ Trên fork công khai, dùng tên GitHub thật và để trống họ tên, MSS
 
 | STT | Thành viên | Tên GitHub | Họ và tên | MSSV | Phân công tổng quát |
 |---:|---|---|---|---|---|
-| 1 | **Mem A** | | | | Chu trình 1 (`ngay-10/bien-dai-dien.csv`) · Điều phối Capstone Ngày 9 & cập nhật `so-dang-ky-ai.csv` · Mục 4 Phần B (`thieu_nhan_khau.py`) · Ghép `kiem-dinh.md` |
-| 2 | **Mem B** | | | | Chu trình 2 (`ngay-10/tinh-tay.md`) · Phân tích `v1` & chọn chỉ số trước giảm thiểu · Mục 1–2 Phần B (`giao_thoa.py`, `rashomon.py`) · Rà `chinh-sach-ai.md` & `danh-gia-tac-dong.md` |
-| 3 | **Mem C** | | | | Chu trình 3 (`ngay-10/thu-tu-choi.md`) · Huấn luyện `v2` (`dac-trung-v2.txt`), `giai_thich.py` & ghi `lab-10.md` · Mục 3, 6 Phần B (`khieu_nai.py`, `kiem_dinh_llm.py`) |
-| 4 | **Mem D** | | | | Evidence Auditor độc lập · `model-card.md` (10 mục) · `charter-v0.md` (mục Ngày 10) · `checkpoint-2.md` · Chủ trì Mục 5 Phần B (Fairness Theatre) & ghép `tra-loi.md` · Chốt `labkit` |
+| 1 | **Mem A** | `@double-n-021` | | | Chu trình 1 (`ngay-10/bien-dai-dien.csv`) · Điều phối Capstone Ngày 9 & cập nhật `so-dang-ky-ai.csv` · Mục 4 Phần B (`thieu_nhan_khau.py`) · Ghép `kiem-dinh.md` |
+| 2 | **Mem B** | `@thbao4545` | | | Chu trình 2 (`ngay-10/tinh-tay.md`) · Phân tích `v1` & chọn chỉ số trước giảm thiểu · Mục 1–2 Phần B (`giao_thoa.py`, `rashomon.py`) · Rà `chinh-sach-ai.md` & `danh-gia-tac-dong.md` |
+| 3 | **Mem C** | `@AnK17-UIT` | | | Chu trình 3 (`ngay-10/thu-tu-choi.md`) · Huấn luyện `v2` (`dac-trung-v2.txt`), `giai_thich.py` & ghi `lab-10.md` · Mục 3, 6 Phần B (`khieu_nai.py`, `kiem_dinh_llm.py`) |
+| 4 | **Mem D** | `@Jay-Gabriel` | | | Evidence Auditor độc lập · `model-card.md` (10 mục) · `charter-v0.md` (mục Ngày 10) · `checkpoint-2.md` · Chủ trì Mục 5 Phần B (Fairness Theatre) & ghép `tra-loi.md` · Chốt `labkit` |
 
 > **Nguyên tắc làm việc song song & chống xung đột Git:**
 > 1. Tuyệt đối **không sửa** bất kỳ tệp nào trong `du-lieu/` và `scripts/`.
@@ -98,22 +98,22 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn cập nhật mục tương ứng (đổi `Mem A/B/C/D` thành `@ten-github` thật sau khi thống nhất) và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### Mem A
+### @double-n-021 (Mem A)
 
 - Việc đã làm:
 - Điều học được:
 
-### Mem B
+### @thbao4545 (Mem B)
 
 - Việc đã làm:
 - Điều học được:
 
-### Mem C
+### @AnK17-UIT (Mem C)
 
 - Việc đã làm:
 - Điều học được:
 
-### Mem D
+### @Jay-Gabriel (Mem D)
 
 - Việc đã làm:
 - Điều học được:
