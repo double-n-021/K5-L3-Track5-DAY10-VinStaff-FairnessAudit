@@ -15,7 +15,7 @@
 - Có người chịu trách nhiệm: mọi hệ thống AI có một chủ hệ thống là chức danh nghiệp vụ, ghi trong sổ đăng ký trước khi chạy. Hệ thống không có chủ thì không được chạy.
 - Công bằng: hệ thống cấp 3 ra hay hỗ trợ quyết định về tài xế, ứng viên hay khách hàng phải có kiểm định công bằng theo nhóm người (`EV-CB`) trước khi chạy và mỗi lần thẩm định lại. Không dùng biến nhạy cảm hay biến thay thế cho chúng (mục 6).
 - Minh bạch: người dùng biết khi đang tương tác với AI hay đọc nội dung do AI tạo (`EV-MB`). Người bị quyết định bất lợi được báo lý do chính và cách khiếu nại.
-- Con người giám sát: quyết định khóa tài khoản, giữ tiền, giảm thu nhập hay từ chối hồ sơ phải có người có thẩm quyền xem lại trong 24 giờ, và người đó có quyền đảo quyết định (`EV-CN`).
+- Con người giám sát: quyết định khóa tài khoản, giữ tiền, giảm thu nhập hoặc mở khóa ca phải có người có thẩm quyền xem lại trong `24 giờ` (riêng mở khóa ca FaceCheck trong `15 phút`); quyết định từ chối hồ sơ tuyển dụng (`A10`) phải do nhân viên tuyển dụng giữ quyền quyết định cuối cùng và khiếu nại được xác nhận trong `2 ngày làm việc`, trả kết quả xem xét lại bởi con người trong tối đa `3 ngày làm việc`, kèm toàn quyền đảo quyết định (`EV-CN`).
 - Quyền riêng tư: hệ thống xử lý dữ liệu cá nhân phải có DPIA (`EV-DPIA`) được DPO duyệt trước khi chạy, chỉ thu trường cần cho mục đích đã ghi, và có hồ sơ trước khi chuyển dữ liệu ra nước ngoài.
 - An toàn khi vận hành: mỗi hệ thống cấp 2 và cấp 3 có kế hoạch giám sát với ngưỡng cụ thể, người được bấm dừng, và hành động khi vượt ngưỡng (`EV-GS`).
 
