@@ -100,8 +100,8 @@ Mỗi bạn cập nhật mục tương ứng (đổi `Mem A/B/C/D` thành `@ten-
 
 ### @double-n-021 (Mem A)
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Thiết kế bảng phân công 4 thành viên theo 5 giai đoạn trong `TEAM.md`; hoàn thành Chu trình 1 phân tích 10 đặc trưng và Cramér's V trong `ngay-10/bien-dai-dien.csv`; chép và cập nhật `kiem_dinh_gan_nhat` (`2026-12`) cho `A10` trong `capstone/khung-ai/so-dang-ky-ai.csv`; khởi tạo và soát chéo `capstone/checkpoint-2.md` trên nhánh `feat/mem-a-double-n-021`.
+- Điều học được: Việc loại bỏ thuộc tính nhạy cảm (`tuoi`, `hon_nhan`) chưa đủ vì các biến như `ten_dem` (`V = 1.00`), `thiet_bi` (`V = 0.20`), `khu_vuc` (chênh duyệt `0.20`) và `nam_kinh_nghiem` bỏ trống (`V = 0.30`) vẫn mang tín hiệu đại diện; cần kiểm tra cả tương quan thống kê lẫn mức liên quan công việc trước khi quyết định giữ, bỏ hoặc `KIEM_DINH`.
 
 ### @thbao4545 (Mem B)
 
