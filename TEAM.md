@@ -110,8 +110,8 @@ Mỗi bạn cập nhật mục tương ứng (đổi `Mem A/B/C/D` thành `@ten-
 
 ### @AnK17-UIT (Mem C)
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành Chu trình 3 viết thư từ chối bằng lời thường kèm báo cáo Ủy ban cho hồ sơ `H01232` (`ngay-10/thu-tu-choi.md`); loại bỏ 5 biến bảo vệ/đại diện trong `ngay-10/dac-trung-v2.txt`, huấn luyện và kiểm định `v2` kết hợp `--trong-so gioi_tinh` (`ket-qua/v2-*`, so sánh `v1`); chạy giải thích cục bộ và phản thực cho hồ sơ `H00915` (`giai_thich.py`), viết ghi chép `ngay-10/lab-10.md`; chạy kiểm định Phần B Mục 3 (`khieu_nai.py` cho `v1`/`v2`) và Mục 6 (`kiem_dinh_llm.py`) trên nhánh `feat/mem-c-AnK17-UIT`.
+- Điều học được: Loại biến bảo vệ/đại diện (`khu_vuc`, `gioi_tinh`, `tuoi`, `hon_nhan`, `thiet_bi`) kết hợp cân bằng trọng số giúp DI ở cả ba chiều tăng lên `0.95`–`0.99` và gánh nặng điểm cần thêm của nhóm `TINH_LAN_CAN` giảm từ `13.42` xuống `10.05`, trong khi độ chính xác chỉ giảm `0.015` (từ `0.708` xuống `0.693`); tuy nhiên PPV vẫn chênh do nhãn lịch sử vốn thiên lệch, và ở kiểm định LLM thì ngay cả khi impact ratio đạt `0.95`, mức lật khi gọi lại (`2/40`) ngang bằng khi đổi danh tính (`2/40`) cho thấy rủi ro tùy tiện ở từng cá nhân.
 
 ### @Jay-Gabriel (Mem D)
 
