@@ -7,7 +7,7 @@
 
 - Tên, phiên bản, ngày: DriverFast v2 (mã hệ thống `A10`, phân loại nội bộ `CAP_3`, EU AI Act `CAO` theo Phụ lục III điểm 4(a), Luật 134/2025/QH15 mức `THAP`), ngày kiểm định `2026-12-11`
 - Chủ hệ thống (chức danh nghiệp vụ): Trưởng phòng Tuyển dụng tài xế
-- Loại mô hình và đặc trưng dùng: Hồi quy logistic tuyến tính (huấn luyện bằng gradient descent `600` lượt, tốc độ học `0,5`, đánh giá kiểm định chéo 5 phần; giải thích cục bộ bằng giá trị SHAP tuyến tính chính xác). Phiên bản v2 loại bỏ toàn bộ thuộc tính được bảo vệ và biến đại diện (`gioi_tinh`, `tuoi`, `hon_nhan`, `khu_vuc`, `thiet_bi`), chỉ sử dụng các đặc trưng liên quan trực tiếp đến năng lực lái xe và dịch vụ theo cấu hình `ngay-10/dac-trung-v2.txt` (đối chiếu khớp danh sách cột cuối trong `ket-qua/v2-mo-hinh.json` khi chốt v2).
+- Loại mô hình và đặc trưng dùng: Hồi quy logistic tuyến tính (huấn luyện bằng gradient descent `600` lượt, tốc độ học `0,5`, đánh giá kiểm định chéo 5 phần; giải thích cục bộ bằng giá trị SHAP tuyến tính chính xác). Phiên bản v2 loại bỏ toàn bộ `5` cột nhạy cảm và biến đại diện (`gioi_tinh`, `tuoi`, `hon_nhan`, `khu_vuc`, `thiet_bi`), chỉ sử dụng `4` đặc trưng liên quan trực tiếp đến năng lực lái xe và dịch vụ từ `ngay-10/dac-trung-v2.txt` (`diem_bai_test`, `so_vi_pham`, `nam_kinh_nghiem`, `loai_xe`), kết hợp cân lại trọng số theo giới tính (`--trong-so gioi_tinh`, ngưỡng mặc định `0.50`). Theo `ket-qua/v2-mo-hinh.json`, độ chính xác tổng thể v2 là `0.693` và tỷ lệ duyệt chung là `0.555`.
 
 ## 2. Mục đích sử dụng
 
@@ -24,8 +24,8 @@
 ## 4. Chỉ số
 
 - Chỉ số hiệu năng và chỉ số công bằng chính, ngưỡng chấp nhận:
-  - **Chỉ số công bằng chính:** Tỷ số tỷ lệ duyệt (`DI`, Disparate Impact — tỷ lệ duyệt của nhóm thấp nhất chia cho nhóm cao nhất), ngưỡng chấp nhận **`DI >= 0,80`** theo quy tắc bốn phần năm trên cả ba chiều (`gioi_tinh`, `nhom_tuoi`, `khu_vuc`). Chọn `DI` trước khi giảm thiểu vì nhãn huấn luyện là quyết định tuyển dụng cũ vốn mang thiên lệch lịch sử, trong khi `DI` đo trực tiếp tác động bất lợi ở kết quả đầu ra mà không lệ thuộc hoàn toàn vào nhãn cũ.
-  - **Chỉ số theo dõi song song (không che giấu đánh đổi):** Cơ hội ngang nhau (`EO` — chênh lệch `TPR`), Dự đoán ngang nhau (`PP` — chênh lệch `PPV`), và **Độ chính xác tổng thể** (Accuracy trên kiểm định chéo 5 phần, đối chiếu trực tiếp từ `ket-qua/v2-mo-hinh.json` và `ket-qua/v2-cong-bang.md`).
+  - **Chỉ số công bằng chính:** Tỷ số tỷ lệ duyệt (`DI`, Disparate Impact — tỷ lệ duyệt của nhóm thấp nhất chia cho nhóm cao nhất), ngưỡng chấp nhận **`DI >= 0,80`** theo quy tắc bốn phần năm trên cả ba chiều (`gioi_tinh`, `nhom_tuoi`, `khu_vuc`). Chọn `DI` trước khi giảm thiểu vì nhãn huấn luyện là quyết định tuyển dụng cũ vốn mang thiên lệch lịch sử, trong khi `DI` đo trực tiếp tác động bất lợi ở kết quả đầu ra mà không lệ thuộc hoàn toàn vào nhãn cũ. Kết quả v2 đều vượt ngưỡng: `gioi_tinh` `DI = 0.95` (v1: `0.85`), `nhom_tuoi` `DI = 0.99` (v1: `0.78`), `khu_vuc` `DI = 0.99` (v1: `0.47`).
+  - **Chỉ số theo dõi song song và đánh đổi (không che giấu):** Độ chính xác tổng thể giảm nhẹ từ `0.708` (v1) xuống `0.693` (v2); Cơ hội ngang nhau (`EO` — chênh lệch `TPR`) cải thiện ở `gioi_tinh` (`0.13 → 0.09`) và `khu_vuc` (`0.21 → 0.09`), nhưng xấu đi ở `nhom_tuoi` (`0.03 → 0.15`, nhóm `50 trở lên` chỉ có `n = 40`); Dự đoán ngang nhau (`PP` — chênh lệch `PPV`) ở v2 là `0.13` theo `gioi_tinh`, `0.02` theo `nhom_tuoi` và `0.21` theo `khu_vuc` (đối chiếu khớp `ket-qua/v2-cong-bang.md`).
 
 ## 5. Dữ liệu đánh giá
 
@@ -42,13 +42,13 @@
 
 | Nhóm | n | Tỷ lệ duyệt | TPR | Ghi chú |
 |---|---:|---:|---:|---|
-| Nam | … | … | … | Chờ số liệu từ `ket-qua/v2-cong-bang.md` (Mem C) |
-| Nữ | … | … | … | Chờ số liệu từ `ket-qua/v2-cong-bang.md` (Mem C) |
-| dưới 50 | … | … | … | Chờ số liệu từ `ket-qua/v2-cong-bang.md` (Mem C) |
-| 50 trở lên | … | … | … | Nhóm nhỏ (`n < 50`), kết luận dè dặt; chờ số liệu từ `ket-qua/v2-cong-bang.md` (Mem C) |
-| NOI_THANH | … | … | … | Chờ số liệu từ `ket-qua/v2-cong-bang.md` (Mem C) |
-| NGOAI_THANH | … | … | … | Chờ số liệu từ `ket-qua/v2-cong-bang.md` (Mem C) |
-| TINH_LAN_CAN | … | … | … | Chờ số liệu từ `ket-qua/v2-cong-bang.md` (Mem C) |
+| Nam | 855 | 0.56 | 0.74 | `FPR = 0.34`, `PPV = 0.72`; `DI` giới tính đạt `0.95`, `EO = 0.09` |
+| Nữ | 122 | 0.53 | 0.66 | `FPR = 0.42`, `PPV = 0.58`; cần theo dõi chênh `TPR` (`0.09`) và `PPV` (`0.13`) |
+| dưới 50 | 937 | 0.55 | 0.73 | `FPR = 0.35`, `PPV = 0.70`; `DI` nhóm tuổi đạt `0.99` |
+| 50 trở lên | 40 | 0.55 | 0.88 | Nhóm nhỏ (`n < 50`), kết luận dè dặt; `FPR = 0.30`, `PPV = 0.68`, chênh `TPR` (`EO = 0.15 > 0.10`) |
+| NOI_THANH | 427 | 0.55 | 0.73 | `FPR = 0.32`, `PPV = 0.75`; `DI` khu vực đạt `0.99`, `EO = 0.09` |
+| NGOAI_THANH | 358 | 0.56 | 0.72 | `FPR = 0.34`, `PPV = 0.73` |
+| TINH_LAN_CAN | 192 | 0.56 | 0.81 | `FPR = 0.41`, `PPV = 0.54`; `DI` khu vực tăng từ `0.47` (v1) lên `0.99`, đánh đổi chênh `PPV = 0.21` |
 
 ## 8. Cân nhắc đạo đức
 

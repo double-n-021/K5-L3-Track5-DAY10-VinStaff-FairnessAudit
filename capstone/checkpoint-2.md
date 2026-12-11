@@ -11,7 +11,7 @@
 | DPIA (Ngày 6) | capstone/dpia-nhap.md | Đã chép đầy đủ DPIA Ngày 6 (từ fork `K5-L3-Track5-DAY06-BuiDangNhatNguyen-2A202603937-PrivacyLaw`) vào fork Ngày 10 cho tính năng gợi ý điểm đến với 4 luồng dữ liệu, cơ sở pháp lý Điều 9/19 Luật 91/2025, kiểm soát opt-out và kết luận `CHAP_NHAN_CO_DIEU_KIEN`. |
 | Đánh giá tác động AI (Ngày 9) | capstone/khung-ai/danh-gia-tac-dong.md | Kế thừa đánh giá tác động AI rủi ro cao nhất từ Ngày 9 (`A08` SafeScore) với các tác hại cụ thể, biện pháp và người chịu trách nhiệm nghiệp vụ (Mem B hoàn thiện đồng bộ). |
 | Kiểm định công bằng (Ngày 10) | ngay-10/kiem-dinh.md | Mem A hoàn tất Chu trình 1 (`bien-dai-dien.csv`), đang chờ tổng hợp số liệu `v1`/`v2` và giải thích từ Mem B/Mem C để hoàn chỉnh `ngay-10/kiem-dinh.md` và Phần B trước khi chốt Checkpoint 2. |
-| Model card (Ngày 10) | capstone/khung-ai/model-card.md | Mem D đã hoàn thiện mục 1–6 và 8–10 theo Mitchell và cs. (2019) (gồm bản tóm tắt bằng lời thường cho ứng viên, khớp chủ hệ thống `Trưởng phòng Tuyển dụng tài xế`), chờ ghép số liệu bảng mục 7 từ `ket-qua/v2-cong-bang.md` của Mem C. |
+| Model card (Ngày 10) | capstone/khung-ai/model-card.md | Mem D đã hoàn thiện đủ 10 mục theo Mitchell và cs. (2019), khớp toàn bộ số liệu bảng mục 7 với `ket-qua/v2-cong-bang.md` (ghi rõ nhóm nhỏ `n = 40`), giữ đúng chủ hệ thống `Trưởng phòng Tuyển dụng tài xế` và kèm bản tóm tắt lời thường cho ứng viên. |
 
 ## Soát chéo DriverFast (A10)
 
@@ -19,9 +19,9 @@ Cùng một hệ thống phải mang cùng thông tin ở mọi nơi. Ghi giá t
 
 | Thông tin | danh-muc-ai.csv | xep-loai-rui-ro.csv | so-dang-ky-ai.csv | danh-gia-tac-dong.md | model-card.md | Khớp? |
 |---|---|---|---|---|---|---|
-| Chủ hệ thống | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế | Giám đốc Vận hành tài xế (file đánh giá `A08` SafeScore; `A10` giữ nhất quán Trưởng phòng Tuyển dụng tài xế) | Trưởng phòng Tuyển dụng tài xế (chốt khi Mem D điền mục 1) | CO |
+| Chủ hệ thống | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế | Trưởng phòng Tuyển dụng tài xế | Giám đốc Vận hành tài xế (file đánh giá `A08` SafeScore; `A10` giữ nhất quán Trưởng phòng Tuyển dụng tài xế) | Trưởng phòng Tuyển dụng tài xế | CO |
 | Mức rủi ro (bậc EU, mức Việt Nam, cấp nội bộ) | Tác động CAO | EU `CAO` (Phụ lục III 4a), VN `THAP` | EU `CAO`, VN `THAP`, nội bộ `CAP_3` (`R3a;R3b;R2a`) | Mục 1 nhắc `A10` thuộc `CAP_3`, trạng thái `CHO_PHE_DUYET` | Hệ thống rủi ro cao (Phụ lục III 4a), `CAP_3` | CO |
-| Tác hại hay chỉ số công bằng chính | Tuyển dụng tài xế (`HO_TRO`, nhân viên quyết định cuối) | Nghĩa vụ `EU-RM;EU-DG;EU-HO;EU-CA;EU-AR` | Bắt buộc kiểm định công bằng (`EV-CB`) cho quyết định về người | Kiểm soát bất công và quyền khiếu nại cho hệ thống `CAP_3` | Chỉ số công bằng & kết quả theo nhóm lấy từ `ket-qua/v2-cong-bang.md` | CO |
+| Tác hại hay chỉ số công bằng chính | Tuyển dụng tài xế (`HO_TRO`, nhân viên quyết định cuối) | Nghĩa vụ `EU-RM;EU-DG;EU-HO;EU-CA;EU-AR` | Bắt buộc kiểm định công bằng (`EV-CB`) cho quyết định về người | Kiểm soát bất công và quyền khiếu nại cho hệ thống `CAP_3` | `DI >= 0.80` (v2 đạt giới `0.95`, tuổi `0.99`, khu vực `0.99`; theo dõi `EO`, `PP`) khớp `ket-qua/v2-cong-bang.md` | CO |
 
 ## Điểm yếu nhất nhóm tự thấy
 
