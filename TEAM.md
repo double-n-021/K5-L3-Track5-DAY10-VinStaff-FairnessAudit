@@ -1,35 +1,119 @@
 # TEAM · Track 5 · Day 10
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo Checkpoint 2 của chúng tôi**
+- **Tên nhóm:** VinStaff
+- **Lớp:** (Cập nhật lớp)
+- **Nhóm đọc chéo Checkpoint 2 của chúng tôi:** (Cập nhật tên nhóm đọc chéo)
 
 ## Thành viên
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 10 và Checkpoint 2 vào cột Phân công.
+Trên fork công khai, dùng tên GitHub thật và để trống họ tên, MSSV (trừ khi chương trình yêu cầu). Hiện tại phân công theo vai trò **Mem A, Mem B, Mem C, Mem D** để nhóm tự điền thông tin thành viên sau.
 
-| STT | Tên GitHub | Họ và tên | MSSV | Phân công |
-|---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| STT | Thành viên | Tên GitHub | Họ và tên | MSSV | Phân công tổng quát |
+|---:|---|---|---|---|---|
+| 1 | **Mem A** | | | | Chu trình 1 (`ngay-10/bien-dai-dien.csv`) · Điều phối Capstone Ngày 9 & cập nhật `so-dang-ky-ai.csv` · Mục 4 Phần B (`thieu_nhan_khau.py`) · Ghép `kiem-dinh.md` |
+| 2 | **Mem B** | | | | Chu trình 2 (`ngay-10/tinh-tay.md`) · Phân tích `v1` & chọn chỉ số trước giảm thiểu · Mục 1–2 Phần B (`giao_thoa.py`, `rashomon.py`) · Rà `chinh-sach-ai.md` & `danh-gia-tac-dong.md` |
+| 3 | **Mem C** | | | | Chu trình 3 (`ngay-10/thu-tu-choi.md`) · Huấn luyện `v2` (`dac-trung-v2.txt`), `giai_thich.py` & ghi `lab-10.md` · Mục 3, 6 Phần B (`khieu_nai.py`, `kiem_dinh_llm.py`) |
+| 4 | **Mem D** | | | | Evidence Auditor độc lập · `model-card.md` (10 mục) · `charter-v0.md` (mục Ngày 10) · `checkpoint-2.md` · Chủ trì Mục 5 Phần B (Fairness Theatre) & ghép `tra-loi.md` · Chốt `labkit` |
+
+> **Nguyên tắc làm việc song song & chống xung đột Git:**
+> 1. Tuyệt đối **không sửa** bất kỳ tệp nào trong `du-lieu/` và `scripts/`.
+> 2. Mỗi tệp dùng chung chỉ có **1 người giữ quyền ghi và commit cuối** (`ngay-10/kiem-dinh.md` do **Mem A** ghép; `ngay-10/lab-10-phan-b/tra-loi.md` do **Mem D** ghép). Các thành viên khác gửi phần của mình để người giữ tệp tổng hợp.
+> 3. Trước khi làm hoặc push: chạy `git pull --rebase --autostash origin main`, bật UTF-8 trên Windows (`$env:PYTHONUTF8 = "1"`).
+
+---
+
+## Bảng phân công 4 người theo từng giai đoạn
+
+### Giai đoạn 0 · Chuẩn bị môi trường & Chép hồ sơ Capstone từ Ngày 9 (Trước buổi học)
+
+| Thành viên | Tệp / Hạng mục sở hữu | Việc cần làm & lệnh kiểm tra | Đầu ra bàn giao cho nhóm |
+|---|---|---|---|
+| **Mem A** | Môi trường repo & `capstone/khung-ai/so-dang-ky-ai.csv` | Chạy `python3 check_setup.py`; chép `so-dang-ky-ai.csv` từ fork Ngày 9 sang fork Ngày 10; kiểm tra các hệ thống `A01`–`A11` giữ nguyên mã và chủ sở hữu nghiệp vụ. | Xác nhận repo chạy `Sẵn sàng`; `so-dang-ky-ai.csv` sẵn sàng cập nhật ở Giai đoạn 3. |
+| **Mem B** | `capstone/khung-ai/chinh-sach-ai.md`, `danh-gia-tac-dong.md` | Chép `chinh-sach-ai.md` và `danh-gia-tac-dong.md` từ fork Ngày 9; đọc trước `du-lieu/tom-tat-cong-bang-giai-thich.md` (mục thiên lệch & thước đo). | Xác nhận `kiem_so_dang_ky.py` và `kiem_danh_gia.py` không báo lỗi. |
+| **Mem C** | Dữ liệu đầu vào & `du-lieu/hai-muoi-ung-vien.csv`, `giai-thich-h01232.md` | Đọc trước cấu trúc `du-lieu/ho-so-huan-luyen.csv` (`977` hồ sơ), `driverfast-v1.txt` và 10 đặc trưng trong `dac-trung-de-xuat.csv`. | Ghi chú danh sách biến nhạy cảm và biến nghi ngờ đại diện chuẩn bị cho Chu trình 1. |
+| **Mem D** | `capstone/van-hanh/charter-v0.md`, DPIA Ngày 6 (`capstone/dpia-nhap.md`) | Chép `charter-v0.md` từ fork Ngày 9 và bản DPIA từ fork Ngày 6 (hoặc kiểm tra đường dẫn link DPIA); đọc trước `RUBRIC.md` và `CHECKPOINTS.md`. | Sẵn sàng khung Checkpoint 2 để nối kết quả Ngày 10 ngay sau Phần A. |
+
+---
+
+### Giai đoạn 1 · Ba chu trình trên lớp (0:10–1:10 · 15/60 điểm Phần A)
+
+| Chu trình | Người thực hiện chính (Người gõ) | Vai phối hợp (Người đọc · Người chạy · Kiểm chứng) | Việc cần làm & lệnh tự kiểm |
+|---|---|---|---|
+| **Chu trình 1 · Biến đại diện** (0:10–0:30) | **Mem A** (`ngay-10/bien-dai-dien.csv`) | Đọc: **Mem B** · Chạy: **Mem C** · Kiểm chứng: **Mem D** | Phân tích `F01`–`F10` theo Cramér's V và liên quan công việc (`ten_dem`, `tuoi`, `hon_nhan`, `khu_vuc`, `thiet_bi`, `nam_kinh_nghiem`...). Chạy `python3 scripts/kiem_bien_dai_dien.py`. |
+| **Chu trình 2 · Đo công bằng bằng tay** (0:30–0:50) | **Mem B** (`ngay-10/tinh-tay.md`) | Đọc: **Mem C** · Chạy: **Mem D** · Kiểm chứng: **Mem A** | Đếm tay trên 20 ứng viên (`du-lieu/hai-muoi-ung-vien.csv`), điền bảng Nam/Nữ (`SR`, `TPR`) và giải thích vì sao ngang tỷ lệ duyệt nhưng không ngang cơ hội. Chạy `python3 scripts/kiem_tinh_tay.py`. |
+| **Chu trình 3 · Thư từ chối H01232** (0:50–1:10) | **Mem C** (`ngay-10/thu-tu-choi.md`) | Đọc: **Mem D** · Chạy: **Mem A** · Kiểm chứng: **Mem B** | Đọc `du-lieu/giai-thich-h01232.md`; viết 2 lý do + thay đổi hành động được bằng lời thường cho ứng viên; ghi dòng báo Ủy ban lý do thật là `khu_vuc`. Chạy `python3 scripts/kiem_thu_tu_choi.py`. |
+
+---
+
+### Giai đoạn 2 · Lab 10 Phần A – Kiểm định công bằng DriverFast (1:20–2:10 · 45/60 điểm Phần A)
+
+| Thành viên | Bước & Tệp phụ trách | Công việc cụ thể & Lệnh thực thi | Bàn giao & Tự kiểm |
+|---|---|---|---|
+| **Mem B** | **Bước 1–2:** Mô hình gốc `v1` & Chọn chỉ số (`ngay-10/kiem-dinh.md` mục 1–2) | Chạy `python3 scripts/huan_luyen.py --ten v1 --cau-hinh du-lieu/driverfast-v1.txt` và `python3 scripts/do_cong_bang.py --ten v1`; đọc `ket-qua/v1-cong-bang.md`; chốt chỉ số chính & ngưỡng **trước** khi giảm thiểu. | Gửi nội dung mục 1–2 cho **Mem A** ghép vào `kiem-dinh.md`; giữ `ket-qua/v1-*`. |
+| **Mem C** | **Bước 3–4 & 6:** Giảm thiểu `v2`, Giải thích & Ghi chép (`ngay-10/dac-trung-v2.txt`, `ngay-10/lab-10.md`) | Sửa `ngay-10/dac-trung-v2.txt`, chạy `python3 scripts/huan_luyen.py --ten v2 --cau-hinh ngay-10/dac-trung-v2.txt` (thử nghiệm đặt `--ten thu1`, nhớ xóa `thu1-*` trước khi nộp), chạy `do_cong_bang.py --ten v2 --so-sanh v1`, chọn 1 hồ sơ `duyet=0` chạy `giai_thich.py --ten v2 --ho-so H.....`; viết `ngay-10/lab-10.md`. | Gửi số liệu mục 3–4 cho **Mem A** ghép `kiem-dinh.md`; gửi `ket-qua/v2-*` cho **Mem D**. |
+| **Mem A** | **Tổng hợp & Bước 5:** Ghép `ngay-10/kiem-dinh.md` (mục 1–5) | Ghép phần mục 1–2 (Mem B), mục 3–4 (Mem C), cùng nhóm chốt mục 5 (`Đề xuất cho Ủy ban`: `TRA_LAI` hoặc `DUYET_CO_DIEU_KIEN` với >= 3 điều kiện cụ thể). | Chạy `python3 scripts/kiem_kiem_dinh.py` tới khi không còn lỗi. |
+| **Mem D** | **Bước 5–6:** `capstone/khung-ai/model-card.md` (mục 1–7) & Kiểm chứng | Điền mục 1–7 của `model-card.md` khớp chính xác số liệu `ket-qua/v2-cong-bang.md` (ghi rõ nhóm nhỏ `n < 50`, chủ hệ thống nghiệp vụ); soát đối chiếu toàn bộ Phần A. | Chạy `python3 scripts/kiem_model_card.py` và chốt `python3 -m labkit` hiện `Sẵn sàng nộp`. |
+
+---
+
+### Giai đoạn 3 · Checkpoint 2 – Khung quản trị AI v1 (2:10–2:45 · 25% điểm khóa học)
+
+| Thành viên | Tệp phụ trách | Công việc cụ thể | Lệnh tự kiểm |
+|---|---|---|---|
+| **Mem D** | `capstone/khung-ai/model-card.md` (mục 8–10) & `capstone/van-hanh/charter-v0.md` | Hoàn tất mục 8–10 của `model-card.md` (mục 10 viết bằng lời thường cho ứng viên); điền đầy đủ mục `## Công bằng và minh bạch của mô hình` (Ngày 10) trong `charter-v0.md`. | `python3 scripts/kiem_model_card.py` |
+| **Mem A** | `capstone/khung-ai/so-dang-ky-ai.csv` & `capstone/checkpoint-2.md` | Cập nhật `kiem_dinh_gan_nhat` của dòng `A10` thành tháng hiện tại (`2026-12`); hoàn thiện bảng bằng chứng 7 dòng và bảng soát chéo `A10` trong `capstone/checkpoint-2.md`. | `python3 scripts/kiem_so_dang_ky.py` |
+| **Mem B** | Rà soát `chinh-sach-ai.md`, `danh-gia-tac-dong.md` & `dpia-nhap.md` | Đối chiếu tính nhất quán vai trò, bậc rủi ro, chủ sở hữu nghiệp vụ và biện pháp từ DPIA Ngày 6 sang đánh giá tác động Ngày 9 và kết quả Ngày 10; chốt mục `Điểm yếu nhất nhóm tự thấy` cùng nhóm. | `python3 scripts/kiem_danh_gia.py` |
+| **Mem C** | Chuẩn bị trình bày & Kiểm tra chéo cuối Checkpoint 2 | Chuẩn bị tóm tắt 5 phút nếu được gọi trình bày (vì sao chọn chỉ số, kết quả v1→v2, đánh đổi, quyết định Ủy ban); cùng Mem D chạy kiểm tra tổng. | `python3 -m labkit --checkpoint-2` |
+
+---
+
+### Giai đoạn 4 · Lab 10 Phần B – Kiểm định nâng cao (Làm sau Phần A, hạn 23:59 · 40/100 điểm Lab 10)
+
+> **Lưu ý bắt buộc:** Điền xong **Mục 0 (Thẻ vai)** trong `ngay-10/lab-10-phan-b/tra-loi.md` **trước** khi chạy bất kỳ script nào của Phần B.
+
+| Thành viên | Mục phụ trách | Script cần chạy & Tệp `ket-qua/` | Nội dung gửi về **Mem D** ghép `tra-loi.md` |
+|---|---|---|---|
+| **Cả nhóm** | **Mục 0 · Thẻ vai** | Không dùng script (làm trước khi chạy) | Chốt 4 vai: **Mem A** (Ứng viên tỉnh lân cận), **Mem B** (Trưởng phòng tuyển dụng), **Mem C** (Pháp chế), **Mem D** (Giám đốc vận hành), mỗi vai 1 thước đo (`DI`/`EO`/`EOdds`/`PP`) và lý do 1 câu. |
+| **Mem B** | **Mục 1 · Giao thoa** & **Mục 2 · Rashomon** | `python3 scripts/giao_thoa.py --ten v1` & `--ten v2` → `v1/v2-giao-thoa.json`; `python3 scripts/rashomon.py --cau-hinh ngay-10/dac-trung-v2.txt` → `rashomon.json` | Đọc ô thấp nhất, impact ratio, ô bị loại `< 2%`, KTC 95%; đọc số mô hình tập Rashomon, số hồ sơ bị lật, dải DI và lập luận pháp chế (*Less Discriminatory Alternative*). |
+| **Mem C** | **Mục 3 · Đường khiếu nại** & **Mục 6 · Kiểm định LLM** | `python3 scripts/khieu_nai.py --ten v1` & `--ten v2` → `v1/v2-khieu-nai.json`; `python3 scripts/kiem_dinh_llm.py` → `llm-kiem-dinh.json` | Đọc nhóm chịu gánh nặng lớn nhất ở v1, điểm trung bình phải thêm v1→v2; đọc ô thấp nhất LLM, số CV lật khi đổi danh tính vs gọi lại, cặp giới và kết luận cho ứng viên/CaseCo. |
+| **Mem A** | **Mục 4 · Thiếu nhân khẩu học** | `python3 scripts/thieu_nhan_khau.py --ten v2` → `v2-thieu-nhan-khau.json` | Đọc cận dưới, cận trên DI và giải thích vì sao không chỉ báo cáo DI trên người còn biết cũng như không đoán giới tính từ tên. |
+| **Mem D** | **Mục 5 · Fairness Theatre** & **Chốt nộp bài** | Đọc `ngay-10/lab-10-phan-b/bao-cao-nha-cung-cap.md` (không có script) | Chủ trì rà 12 đoạn để bắt đúng các đoạn lỗi (tránh bắt nhầm); ghép hoàn chỉnh `ngay-10/lab-10-phan-b/tra-loi.md`, xóa mọi `ket-qua/thu1-*` nếu có, chạy lại `labkit` và `labkit --checkpoint-2` rồi push `main`. |
+
+---
 
 ## Vai trong ba chu trình và Lab 10
 
-Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to dữ liệu, bản tóm tắt, đối chiếu số với `ket-qua/`, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-10/lab-10.md`).
+Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to dữ liệu, bản tóm tắt, đối chiếu số với `ket-qua/`, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-10/lab-10.md`), và **Kiểm chứng bằng chứng** (đối chiếu độc lập số liệu, cỡ mẫu `n` và tách nhiệm vụ).
 
-| Phần | Người gõ | Người đọc | Người chạy |
-|---|---|---|---|
-| Chu trình 1 · Biến đại diện | | | |
-| Chu trình 2 · Đo công bằng | | | |
-| Chu trình 3 · Thư từ chối | | | |
-| Lab 10 | | | |
-| Checkpoint 2 · người trình bày nếu được gọi | | | |
+| Phần | Người gõ | Người đọc | Người chạy | Kiểm chứng bằng chứng |
+|---|---|---|---|---|
+| Chu trình 1 · Biến đại diện | Mem A | Mem B | Mem C | Mem D |
+| Chu trình 2 · Đo công bằng | Mem B | Mem C | Mem D | Mem A |
+| Chu trình 3 · Thư từ chối | Mem C | Mem D | Mem A | Mem B |
+| Lab 10 · Phần A | Mem A | Mem B | Mem C | Mem D |
+| Lab 10 · Phần B | Mem D | Mem A | Mem C | Mem B |
+| Checkpoint 2 · người trình bày nếu được gọi | Mem C | Mem B | Mem D | Mem A |
 
 ## INDIVIDUAL
 
-Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+Mỗi bạn cập nhật mục tương ứng (đổi `Mem A/B/C/D` thành `@ten-github` thật sau khi thống nhất) và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### Mem A
+
+- Việc đã làm:
+- Điều học được:
+
+### Mem B
+
+- Việc đã làm:
+- Điều học được:
+
+### Mem C
+
+- Việc đã làm:
+- Điều học được:
+
+### Mem D
 
 - Việc đã làm:
 - Điều học được:
