@@ -9,7 +9,7 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 | Vai | Thước đo | Lý do |
 |---|---|---|
 | Ứng viên ở tỉnh lân cận | EO | Tuyển dụng là can thiệp hỗ trợ (cơ hội việc làm), người chịu thiệt lớn nhất khi mô hình sai là ứng viên đủ năng lực nhưng bị loại oan (FN), nên cần tỷ lệ duyệt đúng (TPR) ngang nhau giữa các nhóm. |
-| Trưởng phòng tuyển dụng | DI | Vì nhãn lịch sử mang sẵn thiên lệch quyết định cũ của nhân viên và tuyển dụng là cơ hội tiếp cận việc làm, cần tỷ lệ duyệt giữa các nhóm đạt ngưỡng 4/5 để tránh thu hẹp nguồn tài xế ở các nhóm bị bất lợi. |
+| Trưởng phòng tuyển dụng | EO | Vì duyệt hồ sơ là can thiệp hỗ trợ cấp việc làm và bộ phận tuyển dụng chịu thiệt khi bỏ sót ứng viên thực sự đủ năng lực (sai âm), cần đảm bảo cơ hội được duyệt ngang nhau (TPR ngang nhau) giữa các nhóm đạt yêu cầu. |
 | Pháp chế | DI | Tuyển dụng chịu điều chỉnh cấm phân biệt đối xử gián tiếp theo Bộ luật Lao động 2019 và quy tắc 4/5, nên tác động bất lợi đo bằng tỷ số tỷ lệ duyệt (không lệ thuộc nhãn cũ) là bằng chứng rủi ro pháp lý trực tiếp nhất. |
 | Giám đốc vận hành | PP | Nếu coi việc duyệt tài xế kém an toàn vào đội xe là sai lầm gây hại vận hành (FP), cần tỷ lệ người thật sự đạt chuẩn trong nhóm được duyệt (PPV) tương đương giữa các nhóm để giữ đồng đều chất lượng và an toàn dịch vụ. |
 
