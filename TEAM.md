@@ -100,8 +100,8 @@ Mỗi bạn cập nhật mục tương ứng (đổi `Mem A/B/C/D` thành `@ten-
 
 ### @double-n-021 (Mem A)
 
-- Việc đã làm: Thiết kế bảng phân công 4 thành viên theo 5 giai đoạn trong `TEAM.md`; hoàn thành Chu trình 1 phân tích 10 đặc trưng và Cramér's V trong `ngay-10/bien-dai-dien.csv`; chép và cập nhật `kiem_dinh_gan_nhat` (`2026-12`) cho `A10` trong `capstone/khung-ai/so-dang-ky-ai.csv`; khởi tạo và soát chéo `capstone/checkpoint-2.md` trên nhánh `feat/mem-a-double-n-021`.
-- Điều học được: Việc loại bỏ thuộc tính nhạy cảm (`tuoi`, `hon_nhan`) chưa đủ vì các biến như `ten_dem` (`V = 1.00`), `thiet_bi` (`V = 0.20`), `khu_vuc` (chênh duyệt `0.20`) và `nam_kinh_nghiem` bỏ trống (`V = 0.30`) vẫn mang tín hiệu đại diện; cần kiểm tra cả tương quan thống kê lẫn mức liên quan công việc trước khi quyết định giữ, bỏ hoặc `KIEM_DINH`.
+- Việc đã làm: Thiết kế bảng phân công 4 thành viên theo 5 giai đoạn trong `TEAM.md`; hoàn thành Chu trình 1 (`ngay-10/bien-dai-dien.csv`); cập nhật `so-dang-ky-ai.csv` (`A10 = 2026-12`) và ẩn họ tên/MSSV ở tiêu đề `capstone/dpia-nhap.md`; tổng hợp đầy đủ 5 mục `ngay-10/kiem-dinh.md` (`v1` từ Mem B, `v2` + giải thích `H00915` từ Mem C, đề xuất `TRA_LAI` 5 điều kiện); chạy kiểm định thiếu nhân khẩu học Phần B (`scripts/thieu_nhan_khau.py --ten v2` → `ket-qua/v2-thieu-nhan-khau.*`) và hoàn thiện `capstone/checkpoint-2.md`.
+- Điều học được: Việc loại bỏ thuộc tính nhạy cảm và biến đại diện (`ten_dem` V = 1.00, `thiet_bi` V = 0.20, `khu_vuc`) kết hợp cân trọng số giúp `DI` đạt `0.95`–`0.99`, nhưng không xóa sạch đánh đổi (`PP` khu vực tăng từ `0.01` lên `0.21`, giao thoa `Nữ × NOI_THANH` đạt `0.75`); đồng thời khi thiếu 15% nhãn giới tính, báo cáo khoảng cận `[0.86, 0.99]` trung thực và an toàn pháp lý hơn hẳn việc tự suy đoán từ tên.
 
 ### @thbao4545 (Mem B)
 

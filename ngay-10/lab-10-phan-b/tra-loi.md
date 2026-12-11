@@ -35,9 +35,9 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 4 · Thiếu nhân khẩu học
 
-- Cận dưới DI: …
-- Cận trên DI: …
-- DI chỉ trên người còn biết có đáng báo cáo một mình không, vì sao: …
+- Cận dưới DI: 0.86
+- Cận trên DI: 0.99
+- DI chỉ trên người còn biết có đáng báo cáo một mình không, vì sao: Không đáng báo cáo một mình, vì trên 85% hồ sơ còn biết (giấu 147 hồ sơ, trong đó có 15 nữ), DI ước lượng là 0.98 — cao hơn DI thật trên toàn tập (0.95) và tạo cảm giác an toàn giả tạo. Bắt buộc phải báo cáo kèm khoảng cận [0.86, 0.99] để thể hiện độ bất định, tuyệt đối không dùng tên hay ảnh để suy đoán giới tính bị thiếu (trái nguyên tắc NYC Local Law 144).
 
 ## 5 · Fairness theatre
 
